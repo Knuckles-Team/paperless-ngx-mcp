@@ -27,7 +27,6 @@ from typing import Any
 from scion_sdk.ingest import (
     ChangeSet,
     EntityRef,
-    IngestBinding,
     IngestError,
     KnowledgeIngest,
     MediaAsset,
@@ -35,12 +34,12 @@ from scion_sdk.ingest import (
     current_ingest,
 )
 
+from paperless_ngx_mcp.kg_ingest import CONTRACT
+
 logger = logging.getLogger("paperless_ngx_mcp.kg.media")
 
 _SOURCE = "paperless-ngx-mcp"
-_BINDING = IngestBinding(
-    connector=_SOURCE, stream="document-media", tool="ingest_document_blob"
-)
+_BINDING = CONTRACT.bind(_SOURCE, "document-media", tool="ingest_document_blob")
 
 # Paperless document fields worth carrying onto the :MediaAsset node.
 _INFO_FIELDS = (

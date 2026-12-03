@@ -11,14 +11,18 @@ from __future__ import annotations
 from types import SimpleNamespace
 
 import pytest
-from scion_sdk.ingest import KnowledgeIngest
+from scion_sdk.ingest import AcceptedContract, KnowledgeIngest
 
+from paperless_ngx_mcp.kg_ingest import CONTRACT
 from paperless_ngx_mcp.kg_media import ingest_document_blob
 
 
 class _FakeTransport:
     def __init__(self):
         self.requests = []
+
+    async def accepted_contract(self, _connector):
+        return AcceptedContract(CONTRACT.digest)
 
     async def source_status(self, _connector, _stream):
         return SimpleNamespace(
