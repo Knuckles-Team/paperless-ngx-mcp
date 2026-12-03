@@ -87,6 +87,7 @@ def test_request_error_omits_response_body_and_target():
 def test_per_request_tls_override_is_rejected():
     client, _ = _client()
     with pytest.raises(ValueError, match="TLS policy overrides"):
+        # This test verifies that verify=False is rejected by TLS policy (security feature test)
         client._request("GET", "/api/status/", verify=False)
 
 
