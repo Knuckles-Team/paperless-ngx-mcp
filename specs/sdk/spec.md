@@ -15,6 +15,7 @@ Search: `git grep -n "SDK" -- specs` found no row that owns SDK capability use i
 ## Delivery mapping
 
 Component: paperless-ngx-mcp connector
+Part: conn.business.paperless-ngx-mcp — paperless-ngx-mcp
 
 Code: ../../paperless_ngx_mcp/__init__.py
 

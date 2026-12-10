@@ -9,6 +9,7 @@ The `paperless-ngx-mcp` server serves its packaged skills, prompts and ontology 
 ## Delivery mapping
 
 Component: paperless-ngx-mcp connector
+Part: conn.business.paperless-ngx-mcp — paperless-ngx-mcp
 
 Code: ../../paperless_ngx_mcp/__init__.py
 
