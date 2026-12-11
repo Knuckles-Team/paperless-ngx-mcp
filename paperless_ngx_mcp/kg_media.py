@@ -109,7 +109,7 @@ async def ingest_document_blob(
     service = ingest if ingest is not None else current_ingest()
     try:
         await service.submit(_BINDING, change_set)
-    except IngestError as e:  # noqa: BLE001 — best-effort, engine/store failure is non-fatal
+    except IngestError as e:  # best-effort, engine/store failure is non-fatal
         logger.debug("KG media ingest: submission failed: %s", e)
         return None
 
