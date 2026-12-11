@@ -14,7 +14,7 @@ from scion_sdk.config import load_config
 from scion_sdk.connector import build_server
 from scion_sdk.connector_identity import connector_version
 
-from .mcp import register_kg_tools  # noqa: F401
+from .mcp import register_kg_tools
 
 __version__ = connector_version("paperless_ngx_mcp")
 
