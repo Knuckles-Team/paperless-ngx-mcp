@@ -1,0 +1,47 @@
+{
+  "topic": "paperless-ngx-mcp — the connector serves its packaged content",
+  "voice": "af_heart",
+  "speed": 165,
+  "sentences": [
+    {
+      "beat": "hook",
+      "source": "README.md",
+      "text": "The package is deployment-neutral."
+    },
+    {
+      "beat": "framing",
+      "source": "README.md",
+      "text": "paperless-ngx-mcp serves its domain over MCP as an agent-connector-sdk connector."
+    },
+    {
+      "beat": "tools",
+      "source": "README.md",
+      "text": "Each public client method is served as its own typed tool."
+    },
+    {
+      "beat": "tools",
+      "source": "README.md",
+      "text": "Tool handlers do not echo malformed JSON or provider exception text."
+    },
+    {
+      "beat": "connect",
+      "source": "README.md",
+      "text": "HTTP errors omit response bodies, connection values, parameters, and record content."
+    },
+    {
+      "beat": "use",
+      "source": "README.md",
+      "text": "Telemetry examples default to content capture disabled."
+    },
+    {
+      "beat": "start",
+      "source": "README.md",
+      "text": "No arbitrary REST escape hatch or password-to-token action is exposed."
+    },
+    {
+      "beat": "start",
+      "source": "README.md",
+      "text": "Pagination is same-origin and bounded; redirects do not carry provider credentials."
+    }
+  ]
+}
