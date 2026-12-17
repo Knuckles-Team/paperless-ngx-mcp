@@ -34,6 +34,8 @@ derived from the client class declared on the connector.
 
 The provider projection uses keyed HMAC identifiers and five content-free node classes:
 document, correspondent, tag, document-type, and storage-path references. Only their
-structural relationships persist. The projection and provider-owned ontology/preset are
+structural relationships persist; OCR text, titles, names, filenames, storage
+locations, timestamps, URLs, raw bytes, and provider identifiers never cross the
+projection boundary. The projection and provider-owned ontology/preset are
 inputs to the central capability compiler; deployment materialization requires its
 reviewed signed bundle and a verified GraphSession.
