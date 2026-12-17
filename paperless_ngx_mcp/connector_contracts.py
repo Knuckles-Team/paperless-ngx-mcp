@@ -627,4 +627,6 @@ ROLES = (
 EFFECTS = {
     "paperless_ingest_projection": "write",
     "paperless_ingestion_projection": "read",
+    "paperless_ngx_autocomplete": "read",
+    "paperless_ngx_global_search": "read",
 }
