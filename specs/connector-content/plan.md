@@ -276,6 +276,10 @@ None. The constitution check passed.
 ## Production caller chain
 
 - `CONN-PAPERLESS-NGX-MCP-CONNECTOR-CONTENT-R001`: `paperless-ngx-mcp` in `pyproject.toml` runs `paperless_ngx_mcp.mcp_server:mcp_server`, which builds the server from the `scion_sdk.connector` entry point `paperless_ngx_mcp:connector` (`paperless_ngx_mcp/__init__.py:24`); the SDK `Connector` then lists the packaged skills, ontology and prompts.
+- `CONN-PAPERLESS-NGX-MCP-CONNECTOR-CONTENT-R003`: MCP `prompts/list` -> `paperless_ngx_mcp/prompts/paperless-ngx-archivist.json` served by the SDK from the package.
+- `CONN-PAPERLESS-NGX-MCP-CONNECTOR-CONTENT-R004`: MCP `prompts/list` -> `paperless_ngx_mcp/prompts/paperless-ngx-operator.json` served by the SDK from the package.
+- `CONN-PAPERLESS-NGX-MCP-CONNECTOR-CONTENT-R005`: MCP `prompts/list` -> `paperless_ngx_mcp/prompts/paperless-ngx-system-administrator.json` served by the SDK from the package.
+- `CONN-PAPERLESS-NGX-MCP-CONNECTOR-CONTENT-R006`: MCP `prompts/list` -> `paperless_ngx_mcp/prompts/paperless-ngx-taxonomy-curator.json` served by the SDK from the package.
 
 ## Cross-repo seams
 

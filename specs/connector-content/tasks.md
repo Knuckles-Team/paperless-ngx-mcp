@@ -6,3 +6,7 @@ Each task line reads `- [ ] T001 [P] [US1] <ID>-R012.4 description`. Tasks run p
 
 - [x] T001 [US1] CONN-PAPERLESS-NGX-MCP-CONNECTOR-CONTENT-R001 Default content.
 - [ ] T002 [US1] CONN-PAPERLESS-NGX-MCP-CONNECTOR-CONTENT-R002 Serve the surface through the package aggregator: keep the declaration module as the re-export, keep the served surface byte-identical and bind the differential test.
+- [ ] T003 [US1] CONN-PAPERLESS-NGX-MCP-CONNECTOR-CONTENT-R003 Archivist agent.
+- [ ] T004 [US1] CONN-PAPERLESS-NGX-MCP-CONNECTOR-CONTENT-R004 Paperless-ngx operator agent.
+- [ ] T005 [US1] CONN-PAPERLESS-NGX-MCP-CONNECTOR-CONTENT-R005 System administrator agent.
+- [ ] T006 [US1] CONN-PAPERLESS-NGX-MCP-CONNECTOR-CONTENT-R006 Taxonomy curator agent.

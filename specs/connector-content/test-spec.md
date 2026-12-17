@@ -5,6 +5,10 @@ Governing spec: [spec.md](spec.md).
 | Test ID | Requirement | Proving test | Expected observation |
 |---|---|---|---|
 | T-001 | `CONN-PAPERLESS-NGX-MCP-CONNECTOR-CONTENT-R001` | `tests/test_default_content_surfaces.py::test_default_content_surfaces` | `resources/list` includes `skill://` and `ontology://`; `prompts/list` includes each packaged prompt. |
+| T-002 | `CONN-PAPERLESS-NGX-MCP-CONNECTOR-CONTENT-R003` | `tests/test_agent_rows.py` | The prompt `paperless-ngx-archivist` has exactly one row and the row names only tools the prompt holds. |
+| T-003 | `CONN-PAPERLESS-NGX-MCP-CONNECTOR-CONTENT-R004` | `tests/test_agent_rows.py` | The prompt `paperless-ngx-operator` has exactly one row and the row names only tools the prompt holds. |
+| T-004 | `CONN-PAPERLESS-NGX-MCP-CONNECTOR-CONTENT-R005` | `tests/test_agent_rows.py` | The prompt `paperless-ngx-system-administrator` has exactly one row and the row names only tools the prompt holds. |
+| T-005 | `CONN-PAPERLESS-NGX-MCP-CONNECTOR-CONTENT-R006` | `tests/test_agent_rows.py` | The prompt `paperless-ngx-taxonomy-curator` has exactly one row and the row names only tools the prompt holds. |
 
 ## Negative and boundary cases
 
