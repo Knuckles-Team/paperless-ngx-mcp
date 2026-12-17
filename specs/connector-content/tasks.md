@@ -10,3 +10,4 @@ Each task line reads `- [ ] T001 [P] [US1] <ID>-R012.4 description`. Tasks run p
 - [ ] T004 [US1] CONN-PAPERLESS-NGX-MCP-CONNECTOR-CONTENT-R004 Paperless-ngx operator agent.
 - [ ] T005 [US1] CONN-PAPERLESS-NGX-MCP-CONNECTOR-CONTENT-R005 System administrator agent.
 - [ ] T006 [US1] CONN-PAPERLESS-NGX-MCP-CONNECTOR-CONTENT-R006 Taxonomy curator agent.
+- [ ] T007 [US1] CONN-PAPERLESS-NGX-MCP-CONNECTOR-CONTENT-R007 The connector declares what it provides to the core.
