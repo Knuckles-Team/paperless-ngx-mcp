@@ -621,3 +621,10 @@ ROLES = (
         tasks=("inspect-system-health", "sync-structure-to-graph"),
     ),
 )
+
+#: What each hand-written tool does: read, write (adds or edits, recoverable) or destructive
+#: (overwrites, deletes, sends, runs code or changes access); served as the tool's annotations.
+EFFECTS = {
+    "paperless_ingest_projection": "write",
+    "paperless_ingestion_projection": "read",
+}

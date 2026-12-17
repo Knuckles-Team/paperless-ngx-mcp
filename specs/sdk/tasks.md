@@ -11,3 +11,4 @@ Each task line reads `- [ ] T001 [P] [US1] <ID>-R012.4 description`. Tasks run p
 - [x] T005 [US5] CONN-PAPERLESS-NGX-MCP-SDK-R005 Hot-path proof.
 - [ ] T006 [US1] CONN-PAPERLESS-NGX-MCP-SDK-R006 Adopt scion-sdk 0.10.0 import paths. Size: S, 1 PR, 30 minutes.
 - [x] T007 [US1] CONN-PAPERLESS-NGX-MCP-SDK-R007 Run on the scion-sdk the connector declares: bind the installed-version test.
+- [ ] T008 [US1] CONN-PAPERLESS-NGX-MCP-SDK-R008 Every hand-written tool states its effect: read, write or destructive.
