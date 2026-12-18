@@ -1,4 +1,7 @@
 # Paperless-ngx MCP
+
+[![Pages](https://img.shields.io/badge/pages-paperless--ngx--mcp-blue)](https://knuckles-team.github.io/paperless-ngx-mcp/) [![Canopy](https://img.shields.io/badge/canopy-paperless--ngx--mcp-green)](https://knuckles-team.github.io/architecture/#repo=paperless-ngx-mcp) [![Org](https://img.shields.io/badge/org-knuckles--team-lightgrey)](https://knuckles-team.github.io/)
+
 ## MCP
 
 ![PyPI - Version](https://img.shields.io/pypi/v/paperless-ngx-mcp)
